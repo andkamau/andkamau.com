@@ -46,4 +46,4 @@ Tools for testing prompts across AI providers and integrating mobile payments in
 - [Talking online safety in Google Chrome](https://www.youtube.com/watch?v=EsyoevqJ9Fo)
 - [Open data tools built around citizens’ needs](https://internationalopendataconfer2016.sched.com/event/7PVT)
   International Open Data Conference · Madrid, 2016
-  [Speaker bio](https://internationalopendataconfer2016.sched.com/speaker/serahnjambi) · [Session slides](https://x.com/andkamau/status/784042108927807488)
+  [Speaker bio](https://internationalopendataconfer2016.sched.com/speaker/serahnjambi) · [Session slides](https://andkamau.com/archive/2016-10-06-iodc16/)
